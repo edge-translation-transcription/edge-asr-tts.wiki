@@ -1,0 +1,3 @@
+We explore the creation and performance of a sample edge workload for Automated Speech Recognition (ASR) using open-source components and artificial intelligence (AI). The key focus of the exploration is CPU-inference on resource-constrained edge devices. The workload runs at the network edge without cloud dependency. Our findings provide proof points for CPU as a viable inference engine for near real-time translation and transcription.
+
+More to come.
